@@ -1,0 +1,44 @@
+
+body{
+  padding: 25px;
+  background: #cde0ea;
+}
+.tdd {
+    background: linear-gradient(#b0cbdd, #a0c2e3);
+    border-radius: 15px;
+    font-size: 0.9rem;
+    color: #1b2741;
+    font-family: 'Trebuchet MS', Helvetica, sans-serif;
+  display: inline-block;
+  transition: transform 0.4s ease;
+}
+.tdd:hover {
+  transform: scale(1.04);
+  color: #000c33;
+  background: linear-gradient(#a8d0eb, #99c2eb);
+}
+.title {
+    font-size: 1.2rem;
+    color: #1b2741;
+    font-family: 'Arial Black', Gadget, sans-serif;
+}
+.time {
+    background: linear-gradient(#324c86, #1d426d);
+    border-radius: 7px;
+    font-size: 1rem;
+    color: #cde0ea;
+    font-family: 'Arial Black', Gadget, sans-serif;
+}
+
+.button {
+  background-color: #324c86;      
+  color: #cde0ea;               
+  cursor: pointer;    
+  border: none;               /* Убираем стандартную рамку */
+  border-radius: 8px;         /* Скругление углов */            
+  transition: background-color 0.3s ease, transform 0.2s ease;
+
+.button:hover {
+  background-color: #081332;  
+  transform: scale(1.04);    
+}
